@@ -35,7 +35,7 @@ You can also choose **Custom** to pick individual scopes.
 
 When a persona doesn't have access to a tool, that tool is removed from the conversation entirely. Zo won't try to use it or tell you it failed — it simply isn't available.
 
-> **Full list of available scopes**
+> [accordion] Full list of available scopes
 >
 > When using custom scopes, you can grant access to specific categories:
 >

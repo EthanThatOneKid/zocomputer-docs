@@ -7,7 +7,7 @@
       "title": "API",
       "source": "https://docs.zocomputer.com/api",
       "path": "api.md",
-      "sha256": "3fd3499486a338c87d7f5934018c9ed3d9d5bd1a834b9c266467cf2b8344724c"
+      "sha256": "7da01bfa90e72ff4d188e1e70015da553350269945670674826014c3b354f4e7"
     },
     {
       "title": "Ask Zo",
@@ -73,7 +73,7 @@
       "title": "Custom domains",
       "source": "https://docs.zocomputer.com/custom-domains",
       "path": "custom-domains.md",
-      "sha256": "d5777147d0094be47e39c536d64aa9331c127d94023d65fd5ced3827be4a6b04"
+      "sha256": "b10b57cbe1529254d4e712e4e80784849fd1ef5b99924fdeb1e13a6cddc74562"
     },
     {
       "title": "Desktop app",
@@ -85,7 +85,7 @@
       "title": "Devices",
       "source": "https://docs.zocomputer.com/devices",
       "path": "devices.md",
-      "sha256": "db09befaaf6b851bc1510738f363ff9b484a50ddb70a421e3288a3e18edaaa02"
+      "sha256": "e1c436a27287b271cd59eae117ed09d98ed16665f3a96158be492e6ab1f0dfc4"
     },
     {
       "title": "Connect GitHub",
@@ -133,7 +133,7 @@
       "title": "MCP Server",
       "source": "https://docs.zocomputer.com/mcp-server",
       "path": "mcp-server.md",
-      "sha256": "81e834eb3236a98b18f26196083aa5aa299d98e1250361fd5efd314660e553ff"
+      "sha256": "e24f4e742aa80c8ecf30fba9cd4d8f023c19728be04a4d4ee02ec92747771ed4"
     },
     {
       "title": "Messaging Channels",
@@ -151,7 +151,7 @@
       "title": "Personas",
       "source": "https://docs.zocomputer.com/personas",
       "path": "personas.md",
-      "sha256": "5355a357c9a3d19bea032288f99dec9ac4ca1c95c7dce36bd93faade85440670"
+      "sha256": "41411f5b66272b7ee6e3728171117430b752163cef627f312066e87e1928793b"
     },
     {
       "title": "Services",
@@ -163,7 +163,7 @@
       "title": "Sites",
       "source": "https://docs.zocomputer.com/sites",
       "path": "sites.md",
-      "sha256": "3c3bb10c183ccd0491f8646a01a3fada663218a9cc98b1a8ed3d514917e5d211"
+      "sha256": "d9e7ef55bf72475928e4ba3ec453b7a2ef56262bce4f28b3b00829bf21a25805"
     },
     {
       "title": "Skills",
@@ -187,7 +187,7 @@
       "title": "Connect to your server",
       "source": "https://docs.zocomputer.com/ssh-zo",
       "path": "ssh-zo.md",
-      "sha256": "344d2165c0753f4979f24d6e5dc8db734d5ef37a27a94e5ee6a5346ce9bc165e"
+      "sha256": "7225f2d8b76420ee93baf23ee3449976a69aa79751dac8498391490251463e01"
     },
     {
       "title": "Sync files",

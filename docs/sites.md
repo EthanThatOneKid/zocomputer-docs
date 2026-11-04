@@ -44,14 +44,14 @@ Websites have two sides, the **backend** and the **frontend**.
 
 Zo creates a simple but powerful website template for you using [Hono](https://hono.dev), a popular minimal **web application framework**.
 
-> **What is a web application framework?**
+> [accordion] What is a web application framework?
 >
 > A **web application framework** is a collection of building blocks that make it easy to build rich, interactive web experiences. The building blocks include:
 >
 > * A way to communicate between your frontend and backend, called an **internal API**. An API is a language for exchanging data between two systems.
 > * A way to handle multiple pages on your site, called **routes**. The framework's **router** is responsible for matching incoming requests to the appropriate page.
 
-> **What are the code files inside my site?**
+> [accordion] What are the code files inside my site?
 >
 > #### Main files
 >
@@ -87,7 +87,7 @@ Zo creates a simple but powerful website template for you using [Hono](https://h
 > * &#x20;`bun.lock` – Used to "lock" the versions of software
 >   packages used in your site.
 
-> **What else should I know about my site?**
+> [accordion] What else should I know about my site?
 >
 > * [Hono](https://hono.dev) is the **web server**. When we call Hono a "server", it's not the same as a "computer server" – it's the the program that handles requests to your site.
 > * [Bun](https://bun.sh) is the **runtime**, which is the environment that runs your web server's code.
@@ -107,11 +107,11 @@ SQLite is a good default choice for your database because it's performant and li
 > You can also ask Zo to point your site to an externally hosted database service, such as [Convex
 > or Supabase](https://www.convex.dev/compare/supabase).
 
-> **How do I explore my SQLite database?**
+> [accordion] How do I explore my SQLite database?
 >
 > When you click on your database file (ends with `.db`), you'll see Zo's built-in SQLite explorer. If you want to explore what's in your database or change the shape of your data, just ask Zo.
 
-> **How does my site connect to SQLite?**
+> [accordion] How does my site connect to SQLite?
 >
 > When your site's backend connects to your SQLite database, it will use Bun's built-in [SQLite driver](https://bun.com/docs/api/sqlite).
 
@@ -128,7 +128,7 @@ There is a huge amount of high-quality **open-source software packages** that de
 
 Sometimes, you'll want to extend your site's functionality using **external software services**.
 
-> **What is Software as a Service (SaaS)?**
+> [accordion] What is Software as a Service (SaaS)?
 >
 > During the [Software as a Service (SaaS)](https://en.wikipedia.org/wiki/Software_as_a_service) boom of the 2010s, many
 > companies began offering building blocks for application features like payments (Stripe), communications (Twilio), and
@@ -144,7 +144,7 @@ Sometimes, you'll want to extend your site's functionality using **external soft
 
 ***
 
-> **[Services](/services)**
+> [card] [Services](/services)
 >
 > Want to run your own servers, APIs, databases, or any long-running process?
 > Learn about **services** on your Zo server.

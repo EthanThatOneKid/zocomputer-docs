@@ -25,7 +25,7 @@ Zo is a full Linux server in the cloud with 50+ tools built in:
 
 ## Configuration
 
-> **Claude Code**
+> [accordion] Claude Code
 >
 > [Claude Code](https://docs.anthropic.com/en/docs/claude-code) is Anthropic's CLI tool for Claude.
 >
@@ -50,7 +50,7 @@ Zo is a full Linux server in the cloud with 50+ tools built in:
 > }
 > ```
 
-> **Claude Desktop**
+> [accordion] Claude Desktop
 >
 > [Claude Desktop](https://claude.ai/download) is Anthropic's desktop app for Claude.
 >
@@ -74,7 +74,7 @@ Zo is a full Linux server in the cloud with 50+ tools built in:
 >
 > Config file location: `~/Library/Application Support/Claude/claude_desktop_config.json` (macOS) or `%APPDATA%\Claude\claude_desktop_config.json` (Windows).
 
-> **Cursor**
+> [accordion] Cursor
 >
 > [Cursor](https://cursor.com) is an AI-powered code editor.
 >
@@ -93,7 +93,7 @@ Zo is a full Linux server in the cloud with 50+ tools built in:
 > }
 > ```
 
-> **Zed**
+> [accordion] Zed
 >
 > [Zed](https://zed.dev) is a high-performance code editor.
 >
@@ -113,7 +113,7 @@ Zo is a full Linux server in the cloud with 50+ tools built in:
 > }
 > ```
 
-> **OpenCode**
+> [accordion] OpenCode
 >
 > [OpenCode](https://opencode.ai) is an open-source AI coding agent for the terminal.
 >
@@ -133,7 +133,7 @@ Zo is a full Linux server in the cloud with 50+ tools built in:
 > }
 > ```
 
-> **Gemini CLI**
+> [accordion] Gemini CLI
 >
 > [Gemini CLI](https://geminicli.com/) is Google's command-line tool for Gemini.
 >
@@ -158,7 +158,7 @@ Zo is a full Linux server in the cloud with 50+ tools built in:
 > }
 > ```
 
-> **Codex**
+> [accordion] Codex
 >
 > [Codex](https://github.com/openai/codex) is OpenAI's CLI tool.
 >
@@ -175,7 +175,7 @@ Zo is a full Linux server in the cloud with 50+ tools built in:
 > args = ["-y", "mcp-remote", "https://api.zo.computer/mcp", "--header", "Authorization:Bearer zo_sk_your_key_here", "--transport", "http-only"]
 > ```
 
-> **Other MCP clients**
+> [accordion] Other MCP clients
 >
 > Zo's MCP endpoint uses standard HTTP transport. For any MCP-compatible client, use:
 >
@@ -204,18 +204,18 @@ Zo is a full Linux server in the cloud with 50+ tools built in:
 
 All [Zo tools](/tools-overview) are exposed via MCP with identical capabilities:
 
-> **[File Operations](/tools/read-file)**
+> [card] [File Operations](/tools/read-file)
 >
 > Read, write, edit files on your Zo computer
 
-> **[Bash Commands](/tools/run-bash-command)**
+> [card] [Bash Commands](/tools/run-bash-command)
 >
 > Execute shell commands
 
-> **[Web Browsing](/tools/read-webpage)**
+> [card] [Web Browsing](/tools/read-webpage)
 >
 > Search the web, read pages, take screenshots
 
-> **[Image Generation](/tools/generate-image)**
+> [card] [Image Generation](/tools/generate-image)
 >
 > Generate and edit images with AI

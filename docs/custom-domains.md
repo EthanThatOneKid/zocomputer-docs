@@ -73,7 +73,7 @@ You can click **Verify now** to manually trigger a verification check.
 
 ## Troubleshooting
 
-> **Domain stuck on 'Pending CNAME'**
+> [accordion] Domain stuck on 'Pending CNAME'
 >
 > DNS changes can take time to propagate. Wait a few minutes and click **Verify now**. You can also check your CNAME record using a DNS lookup tool:
 >
@@ -83,14 +83,14 @@ You can click **Verify now** to manually trigger a verification check.
 >
 > The result should show `cname.zocomputer.io` as the target.
 
-> **Domain stuck on 'Pending SSL'**
+> [accordion] Domain stuck on 'Pending SSL'
 >
 > TLS certificate provisioning typically takes 1-15 minutes. If it's been longer than an hour, check:
 >
 > 1. **CAA records**: If your domain has CAA DNS records, ensure they allow `digicert.com` and `letsencrypt.org`.
 > 2. **Conflicting proxies**: If your domain is already proxied through another Cloudflare zone, you may need to disable that proxy first.
 
-> **SSL certificate errors in browser**
+> [accordion] SSL certificate errors in browser
 >
 > If you see certificate warnings after the domain shows as Active:
 >
@@ -98,7 +98,7 @@ You can click **Verify now** to manually trigger a verification check.
 > 2. Try a hard refresh (Cmd+Shift+R or Ctrl+Shift+R)
 > 3. Try an incognito/private browser window
 
-> **Domain was working but now shows errors**
+> [accordion] Domain was working but now shows errors
 >
 > If your domain stops working:
 >

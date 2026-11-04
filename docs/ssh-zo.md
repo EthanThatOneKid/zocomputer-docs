@@ -5,13 +5,13 @@ You can access your Zo Computer using our built-in [ways to interact with Zo](/)
 
 This guide will walk you through connecting to your Zo server over SSH. One powerful use case SSH enables is using your Zo as a **remote development environment**, allowing you to use Zo from your favorite IDE running on your computer.
 
-> **What is SSH?**
+> [accordion] What is SSH?
 >
 > **Secure Shell Protocol (SSH)** is like a secure phone line to another computer.
 >
 > The secure connection is established using a pair of keys: a **public key** (which can be shared with others), and a **private key** (which is kept secret). Only computers with a known public key registered on your Zo server will be allowed to connect.
 
-> **What's an IDE?**
+> [accordion] What's an IDE?
 >
 > An **Integrated Development Environment (IDE)** is an application that programmers use to develop software and operate servers. Once you've connected an IDE to your Zo server, you can use it to write code (or edit any text file) on your Zo and run commands.
 >
@@ -31,7 +31,7 @@ When you're prompted to "Enter a file in which to save the key", you can press E
 
 When you're prompted to "Enter a passphrase", you can press Enter to leave it empty, or choose a passphrase.
 
-> **Working with SSH key passphrases**
+> [accordion] Working with SSH key passphrases
 >
 > For an additional layer of security, you can add a passphrase to your SSH key. In order to avoid entering the
 > passphrase every time you connect, you can securely cache the key in the SSH agent. GitHub has a [helpful
@@ -142,7 +142,7 @@ Another Cursor window will open, connected to your Zo.
 
 In this new window, open the `/home/workspace` folder on your Zo.
 
-> **Why /home/workspace?**
+> [accordion] Why /home/workspace?
 >
 > The files you can see in the Zo application are in `/home/workspace` on your Zo Computer.
 

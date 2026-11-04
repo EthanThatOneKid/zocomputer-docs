@@ -16,27 +16,27 @@ The Zo desktop app connects your physical computer to Zo, letting the AI run com
 
 ## Capabilities
 
-> **Browser Control**
+> [accordion] Browser Control
 >
 > Lets Zo use Chrome on your computer to browse the web, click elements, fill forms, and take screenshots. Powered by [`agent-browser`](https://github.com/vercel-labs/agent-browser), a bundled CLI that drives Chrome via the DevTools Protocol. Requires Google Chrome or another Chromium-based browser installed on your machine.
 >
 > Because this uses your local browser, Zo can interact with sites you're already logged into.
 
-> **iMessage (macOS only)**
+> [accordion] iMessage (macOS only)
 >
 > Lets Zo send and read iMessages on your computer. Powered by `imsg`, a bundled CLI that reads the macOS Messages database directly.
 >
 > Requires granting Full Disk Access to the Zo desktop app in **System Settings > Privacy & Security**.
 
-> **Shell Commands**
+> [accordion] Shell Commands
 >
 > Lets Zo run shell commands on your computer.
 
-> **File Access**
+> [accordion] File Access
 >
 > Lets Zo read and manage files on your computer: list, read, copy, move, and create directories.
 
-> **Custom**
+> [accordion] Custom
 >
 > Create your own capabilities with a name, permission patterns, and a prompt that tells Zo how to use it. Useful for granting access to specific CLI tools or workflows on your machine.
 >

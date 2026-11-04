@@ -31,7 +31,7 @@ curl -X POST https://api.zo.computer/zo/ask \
 
 Base URL: `https://api.zo.computer`
 
-> **POST /zo/ask**
+> [accordion] POST /zo/ask
 >
 > Send a message to your Zo and get a response.
 >
@@ -106,7 +106,7 @@ Base URL: `https://api.zo.computer`
 >
 > The `x-conversation-id` response header contains the conversation ID for follow-up requests.
 
-> **GET /models/available**
+> [accordion] GET /models/available
 >
 > List all available models you can use with the `/zo/ask` endpoint. When authenticated with an API key, includes your BYOK (Bring Your Own Key) configurations.
 >
@@ -169,7 +169,7 @@ Base URL: `https://api.zo.computer`
 >
 > Whether this is a BYOK (Bring Your Own Key) model
 
-> **GET /personas/available**
+> [accordion] GET /personas/available
 >
 > List all configured personas. Use the returned `id` values with the `persona_id` parameter in `/zo/ask` to override the active persona.
 >
