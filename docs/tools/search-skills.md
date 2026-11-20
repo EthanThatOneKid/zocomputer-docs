@@ -11,4 +11,4 @@ Name or lexical search up to 200 characters; empty lists all skills.
 
 **cursor** `string`
 
-Opaque next\_cursor from the prior page, or omit for the first page.
+Opaque next_cursor from the prior page, or omit for the first page.

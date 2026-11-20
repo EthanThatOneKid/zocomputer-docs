@@ -27,19 +27,19 @@ Unique label (per host) for the service. Lowercase and hyphens allowed. e.g. "my
 
 "http", "tcp", or "process". Use "process" for internal-only localhost services or non-network background processes.
 
-**local\_port** `number` (default: -1)
+**local_port** `number` (default: -1)
 
 Localhost port to expose (1-65535, injected as PORT env var). Required for "http" and "tcp". Omit for "process".
 
 **entrypoint** `string`
 
-Optional command to run the service, e.g. "python3 -m http.server %(ENV\_PORT)s". If omitted, only the tunnel is managed.
+Optional command to run the service, e.g. "python3 -m http.server %(ENV_PORT)s". If omitted, only the tunnel is managed.
 
 **workdir** `string`
 
 Working directory for the service entrypoint. Defaults to /home/workspace.
 
-**env\_vars** `object`
+**env_vars** `object`
 
 Optional environment variables. PORT will be overridden for networked services and is not set for process-only services.
 

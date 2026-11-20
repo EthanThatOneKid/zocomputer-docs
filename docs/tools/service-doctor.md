@@ -5,4 +5,4 @@ Diagnose issues and get details about the status of a user_service.
 
 **service** `string` *required*
 
-Service label or service\_id to inspect.
+Service label or service_id to inspect.

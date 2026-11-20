@@ -13,7 +13,7 @@ Description of the desired motion, scene evolution, and audio description.
 
 Absolute path to the source image. The output video will be saved alongside it.
 
-**file\_suffix** `string` (default: \_video)
+**file_suffix** `string` (default: \_video)
 
 Suffix appended to the source file's stem for the output (e.g., "\_video").
 

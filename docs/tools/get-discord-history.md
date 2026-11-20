@@ -1,11 +1,11 @@
 
 Get message history from a Discord channel, thread, or DM.
 
-When called from a Discord conversation, the tool description includes the current channel\_id, thread\_id, and guild\_id. These are used as defaults when not specified.
+When called from a Discord conversation, the tool description includes the current channel_id, thread_id, and guild_id. These are used as defaults when not specified.
 
 ## Parameters
 
-**channel\_id** `string`
+**channel_id** `string`
 
 Discord channel, thread, or DM ID to read from. Omit to use the current conversation's channel/thread.
 

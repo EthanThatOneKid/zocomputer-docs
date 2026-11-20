@@ -3,7 +3,7 @@ Find prior conversations linked to one exact workspace file path.
 
 ## Parameters
 
-**file\_path** `string` *required*
+**file_path** `string` *required*
 
 One relative path inside /home/workspace, or its /home/workspace-prefixed form.
 

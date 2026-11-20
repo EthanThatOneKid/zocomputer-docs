@@ -5,10 +5,10 @@ Each item requires `operation` and its fields.
 
 ## Parameters
 
-**target\_file** `string` *required*
+**target_file** `string` *required*
 
 The absolute path to the file to edit.
 
 **operations** `object[]` *required*
 
-A list of operations. Each item needs an operation name and its fields: replace\_block (search\_block, replace\_block), insert\_after (after\_block, insert\_block), insert\_before (before\_block, insert\_block), delete\_block (delete\_block), or append\_line (line\_content).
+A list of operations. Each item needs an operation name and its fields: replace_block (search_block, replace_block), insert_after (after_block, insert_block), insert_before (before_block, insert_block), delete_block (delete_block), or append_line (line_content).

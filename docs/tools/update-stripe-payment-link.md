@@ -3,7 +3,7 @@ Update an existing payment link (activate/deactivate).
 
 ## Parameters
 
-**payment\_link\_id** `string` *required*
+**payment_link_id** `string` *required*
 
 Database record ID (uuid) of the payment link to update
 

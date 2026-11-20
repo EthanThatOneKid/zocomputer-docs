@@ -11,7 +11,7 @@ Route path of the existing route to edit, e.g. '/about' or '/api/hello'.
 
 **operations** `object[]` *required*
 
-Edit operations applied in order: replace\_block, insert\_after, insert\_before, delete\_block, append\_line. Same schema as `edit_file`.
+Edit operations applied in order: replace_block, insert_after, insert_before, delete_block, append_line. Same schema as `edit_file`.
 
 **public** `string`
 

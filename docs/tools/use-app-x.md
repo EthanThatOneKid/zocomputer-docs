@@ -3,11 +3,11 @@ Work with the user's connected X (Twitter) account.
 
 ## Parameters
 
-**tool\_name** `string` *required*
+**tool_name** `string` *required*
 
 Action name from `list_app_tools("x")` (e.g., "x-post-tweet", "x-send-dm", "x-get-dms")
 
-**configured\_props** `object` *required*
+**configured_props** `object` *required*
 
 Action parameters (e.g., `{"text": "Hello world!"}` for posting)
 

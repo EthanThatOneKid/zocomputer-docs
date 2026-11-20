@@ -1,10 +1,10 @@
 
 Get full details of a single automation, including the complete instruction text.
 
-Use this to read the full, untruncated instruction for an automation. list\_automations truncates instructions to 200 characters.
+Use this to read the full, untruncated instruction for an automation. list_automations truncates instructions to 200 characters.
 
 ## Parameters
 
-**automation\_id** `string` *required*
+**automation_id** `string` *required*
 
 The unique identifier of the automation to retrieve

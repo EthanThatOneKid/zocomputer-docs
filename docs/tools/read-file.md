@@ -5,30 +5,30 @@ Zo Computer supports a wide range of file formats including text, word processin
 
 ## Parameters
 
-**target\_file** `string` *required*
+**target_file** `string` *required*
 
 The absolute path of the file to read.
 
-**start\_line** `number` (default: -1)
+**start_line** `number` (default: -1)
 
 The 1-indexed line number to start reading from (text files).
 
-**end\_line** `number` (default: -1)
+**end_line** `number` (default: -1)
 
 The 1-indexed line number to end reading at, inclusive (text files).
 
-**read\_entire\_file** `boolean` (default: false)
+**read_entire_file** `boolean` (default: false)
 
 If true, read the entire text file.
 
-**pdf\_epub\_start\_page\_1\_indexed** `number` (default: -1)
+**pdf_epub_start_page_1_indexed** `number` (default: -1)
 
 The 1-indexed start page for the PDF/EPUB read.
 
-**pdf\_epub\_end\_page\_1\_indexed\_inclusive** `number` (default: -1)
+**pdf_epub_end_page_1_indexed_inclusive** `number` (default: -1)
 
 The 1-indexed end page (inclusive) for the PDF/EPUB read.
 
-**pdf\_epub\_include\_images** `boolean` (default: false)
+**pdf_epub_include_images** `boolean` (default: false)
 
 If true, include rendered page images. This is slower and should be used sparingly.

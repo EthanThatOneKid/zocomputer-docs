@@ -7,30 +7,30 @@ Search X (Twitter) for posts and users matching a query.
 
 Natural language prompt describing what to find on X.
 
-**allowed\_x\_handles** `string[]`
+**allowed_x_handles** `string[]`
 
-Only include posts from these X handles (max 10). Cannot be used with excluded\_x\_handles.
+Only include posts from these X handles (max 10). Cannot be used with excluded_x_handles.
 
-**excluded\_x\_handles** `string[]`
+**excluded_x_handles** `string[]`
 
-Exclude posts from these X handles (max 10). Cannot be used with allowed\_x\_handles.
+Exclude posts from these X handles (max 10). Cannot be used with allowed_x_handles.
 
-**time\_range** `string` (default: anytime)
+**time_range** `string` (default: anytime)
 
-Recency window for results: "anytime", "day", "week", "month", "year" (aliases: "a", "d", "w", "m", "y"), or a shorthand like "4h", "48h", "7d", "2w". "anytime" applies no date filter. Unrecognized values are treated as "anytime". When both an explicit date range and time\_range are given, the explicit dates win.
+Recency window for results: "anytime", "day", "week", "month", "year" (aliases: "a", "d", "w", "m", "y"), or a shorthand like "4h", "48h", "7d", "2w". "anytime" applies no date filter. Unrecognized values are treated as "anytime". When both an explicit date range and time_range are given, the explicit dates win.
 
-**from\_date** `string`
+**from_date** `string`
 
-Start date (YYYY-MM-DD). If set, only results on/after this date are considered. Takes precedence over time\_range.
+Start date (YYYY-MM-DD). If set, only results on/after this date are considered. Takes precedence over time_range.
 
-**to\_date** `string`
+**to_date** `string`
 
 End date (YYYY-MM-DD). If set, only results on/before this date are considered.
 
-**enable\_image\_understanding** `boolean` (default: true)
+**enable_image_understanding** `boolean` (default: true)
 
 If true, allow the agent to view and interpret images from X posts.
 
-**enable\_video\_understanding** `boolean` (default: true)
+**enable_video_understanding** `boolean` (default: true)
 
 If true, allow the agent to view and interpret videos from X posts.

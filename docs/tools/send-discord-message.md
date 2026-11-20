@@ -7,14 +7,14 @@ Send a message to the user via Discord.
 
 The text content. Must be non-empty.
 
-**reply\_to\_message\_id** `string`
+**reply_to_message_id** `string`
 
 Optional Discord message ID to reply to. Omit for default reply behavior.
 
-**thread\_id** `string`
+**thread_id** `string`
 
-Optional Discord thread ID to send into. Overrides channel\_id/current context destination.
+Optional Discord thread ID to send into. Overrides channel_id/current context destination.
 
-**channel\_id** `string`
+**channel_id** `string`
 
 Optional Discord channel ID to send into when not targeting a thread.

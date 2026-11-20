@@ -16,11 +16,11 @@ The site is already running (dev server) and accessible to the signed-in user at
 
 Omit public when republishing to preserve current visibility. Visibility changes keep your custom domains and certificates registered, so switching back to public requires no domain setup.
 
-Do NOT use register\_user\_service or update\_user\_service for sites — use this tool instead. The publish config (label, port, entrypoint) is read from the site's zosite.json.
+Do NOT use register_user_service or update_user_service for sites — use this tool instead. The publish config (label, port, entrypoint) is read from the site's zosite.json.
 
 ## Parameters
 
-**site\_path** `string` *required*
+**site_path** `string` *required*
 
 Required. Workspace-relative directory that contains the site's zosite.json (e.g. 'my-site' or 'projects/my-site').
 

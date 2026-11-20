@@ -3,11 +3,11 @@ Update the fulfillment status of one or more orders.
 
 ## Parameters
 
-**order\_ids** `string[]` *required*
+**order_ids** `string[]` *required*
 
 List of order IDs to update (database record IDs)
 
-**fulfillment\_status** `string` *required*
+**fulfillment_status** `string` *required*
 
 New status - either "fulfilled" or "pending"
 

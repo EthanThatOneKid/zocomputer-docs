@@ -3,7 +3,7 @@ Update an existing Stripe product's name or description.
 
 ## Parameters
 
-**product\_id** `string` *required*
+**product_id** `string` *required*
 
 Stripe product ID to update (e.g., "prod\_...")
 

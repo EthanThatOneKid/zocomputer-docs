@@ -9,11 +9,11 @@ Speech generation uses a conformed Vercel AI Gateway model and is paid-only at l
 
 Text to speak, after outer whitespace is removed. Maximum 4,000 characters.
 
-**file\_stem** `string` *required*
+**file_stem** `string` *required*
 
 Output base name.
 
-**output\_dir** `string`
+**output_dir** `string`
 
 Output directory. Defaults to /home/workspace/Audio.
 
@@ -41,6 +41,6 @@ Reserved delivery guidance. Current Grok TTS accepts only the default because it
 
 Optional public speech model ID.
 
-**voice\_sample\_path** `string`
+**voice_sample_path** `string`
 
 Reserved workspace voice sample path. Current profiles reject it.

@@ -66,7 +66,7 @@ Then, you can install ngrok by running the following command:
 brew install ngrok
 ```
 
-Log in to your ngrok account by running the command below, replacing \$YOUR\_TOKEN with the token from your [ngrok account dashboard](https://dashboard.ngrok.com/get-started/your-authtoken).
+Log in to your ngrok account by running the command below, replacing \$YOUR_TOKEN with the token from your [ngrok account dashboard](https://dashboard.ngrok.com/get-started/your-authtoken).
 
 ```sh theme={null}
 ngrok config add-authtoken $YOUR_TOKEN

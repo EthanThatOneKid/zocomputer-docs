@@ -9,20 +9,20 @@ Pattern or fragment to search.
 
 **location** `string` (default: USER)
 
-USER | CONVERSATION | ALL\_CONVERSATIONS (default USER).
+USER | CONVERSATION | ALL_CONVERSATIONS (default USER).
 
-**case\_sensitive** `boolean` (default: true)
+**case_sensitive** `boolean` (default: true)
 
 If true (default), search is case-sensitive; if false, case-insensitive.
 
-**exclude\_pattern** `string`
+**exclude_pattern** `string`
 
-Glob pattern to exclude (e.g. 'node\_modules/\*\*').
+Glob pattern to exclude (e.g. 'node_modules/\*\*').
 
-**include\_pattern** `string`
+**include_pattern** `string`
 
 Glob pattern to include (e.g. '\*\*/\*.py').
 
-**search\_kind** `string` (default: content)
+**search_kind** `string` (default: content)
 
 'content' or 'filename'.

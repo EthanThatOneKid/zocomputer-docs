@@ -45,7 +45,7 @@ You can type @ in the chat to mention a specific tool. You can also simply refer
 * [`Unpublish site`](/tools/unpublish-site) – Unpublish a Zo Site, removing its dedicated URL.
 * [`Create service`](/tools/register-user-service) – Register a managed User Service on your Zo server.
 * [`List services`](/tools/list-user-services) – List managed User Services running on your Zo server.
-* [`Diagnose service`](/tools/service-doctor) – Diagnose issues and get details about the status of a user\_service.
+* [`Diagnose service`](/tools/service-doctor) – Diagnose issues and get details about the status of a user_service.
 * [`Update service`](/tools/update-user-service) – Update a managed user service on your Zo server. Only specify the fields you want to change; omitted fields keep their existing values. Always restarts the service process.
 * [`Delete service`](/tools/delete-user-service) – Delete a managed user service on your Zo server.
 * [`Proxy local service`](/tools/proxy-local-service) – Proxy a local service to a public endpoint using a TCP tunnel, similar to ngrok.

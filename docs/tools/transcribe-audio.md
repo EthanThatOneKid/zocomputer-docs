@@ -5,6 +5,6 @@ Transcription on Zo Computer is powered by [AssemblyAI](https://www.assemblyai.c
 
 ## Parameters
 
-**audio\_file\_path** `string` *required*
+**audio_file_path** `string` *required*
 
 Absolute path to the audio file to transcribe.

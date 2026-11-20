@@ -7,7 +7,7 @@
       "title": "API",
       "source": "https://docs.zocomputer.com/api",
       "path": "api.md",
-      "sha256": "7da01bfa90e72ff4d188e1e70015da553350269945670674826014c3b354f4e7"
+      "sha256": "1dc46209eb4fffe79c6561cc33320ce4cd9ff86319742cb3b9cfa31620733ab9"
     },
     {
       "title": "Ask Zo",
@@ -181,7 +181,7 @@
       "title": "Control a computer via SSH",
       "source": "https://docs.zocomputer.com/ssh-computer",
       "path": "ssh-computer.md",
-      "sha256": "9a6227977e4a75fb51cc194ecd286920a389b775291b9101af83615d63b7f817"
+      "sha256": "3d7d46c3148ce9ee6137abbda53dfd89f2b867fdcbfa68b4bf7c7371da6d750a"
     },
     {
       "title": "Connect to your server",
@@ -199,7 +199,7 @@
       "title": "Tools",
       "source": "https://docs.zocomputer.com/tools",
       "path": "tools.md",
-      "sha256": "06fa7f5b1f9ab1e14538f645d9fbc55b29b39c79229746810437d04105dd5bd0"
+      "sha256": "6c6895791007b181d36403f1ced0efcc4546915c0f8f701e3caeea2a84b11bac"
     },
     {
       "title": "Tools",
@@ -217,13 +217,13 @@
       "title": "Use MCP App",
       "source": "https://docs.zocomputer.com/tools/call-mcp-tool",
       "path": "tools/call-mcp-tool.md",
-      "sha256": "8bec2645c159a4835cc6e31da53fd9989daebc9949060d81fccfe107077d6192"
+      "sha256": "38c708c43cb0afc4df6a651b7e5446c296ca2e1ada4f2fdf4dcb9f3205a8e50e"
     },
     {
       "title": "Connect integration",
       "source": "https://docs.zocomputer.com/tools/connect-integration",
       "path": "tools/connect-integration.md",
-      "sha256": "9cf166344f7524c2fd31e35af836e7e362106f1e4746e1c19942870fd4264f16"
+      "sha256": "92d97295e768d59ca440584d59b65883f2e3fa212c2ce4a949f9e38dc46b58a2"
     },
     {
       "title": "Connect Telegram",
@@ -235,19 +235,19 @@
       "title": "Copy file",
       "source": "https://docs.zocomputer.com/tools/copy-file",
       "path": "tools/copy-file.md",
-      "sha256": "15ad08bfdb3605e8d2bd34b654dd7301bf2771da0d07e33f157b0f43b8e3b463"
+      "sha256": "d14e31ca4ccf39604549844fe69f0be298836a94cdc2b6b36a2b242b485bcfd6"
     },
     {
       "title": "Create automation",
       "source": "https://docs.zocomputer.com/tools/create-automation",
       "path": "tools/create-automation.md",
-      "sha256": "aa102ff313caa7389133f0b2b511cd1d1b229b2cf0dbcfeb93ce6eca132b91e9"
+      "sha256": "143cca33b921c7b569418ecde3bee2ced93c9f0ebda702b009ffaacca5a341fe"
     },
     {
       "title": "Create persona",
       "source": "https://docs.zocomputer.com/tools/create-persona",
       "path": "tools/create-persona.md",
-      "sha256": "90239d3d68e763fa4b1586a647f46d37c7dfccf1a7014280e269953f86cc309c"
+      "sha256": "c82d6eed04fb9bb5bda717a2b4b800118b386918a275ba6aa510acc7df46261a"
     },
     {
       "title": "Create rule",
@@ -259,49 +259,49 @@
       "title": "Create payment link",
       "source": "https://docs.zocomputer.com/tools/create-stripe-payment-link",
       "path": "tools/create-stripe-payment-link.md",
-      "sha256": "7fc20636be968bb5b71fc24ea6ee37f0e979c02b721ca5cbbbee02760dbb5b86"
+      "sha256": "8f201c4dea394c0b34696a1ad9d9108742cd5a8119366c6d9a325ec422c8e764"
     },
     {
       "title": "Create price",
       "source": "https://docs.zocomputer.com/tools/create-stripe-price",
       "path": "tools/create-stripe-price.md",
-      "sha256": "4b90fc7ca91626cc42f85e5f6bb07a9c910a431848fe2bbd4c357a9ca73b19fa"
+      "sha256": "0c80a78c7dab57c2a20af01099d75a56cb1dd0e19ed32501d9479b7d6ab6e056"
     },
     {
       "title": "Create product",
       "source": "https://docs.zocomputer.com/tools/create-stripe-product",
       "path": "tools/create-stripe-product.md",
-      "sha256": "cc17ae3faaaf3a19ac12c4dd6f0202547ca62fe29681cf82ebb93795f9ffc95a"
+      "sha256": "30ad45ef25fe7f35b4254fdb72086b4dba1b48585c58e1d1295a02518319507e"
     },
     {
       "title": "Create site",
       "source": "https://docs.zocomputer.com/tools/create-website",
       "path": "tools/create-website.md",
-      "sha256": "d67e9b37c50b210d0e2dbe239ff1e773e7c3f016f1e7fb92dd3a712262898b5b"
+      "sha256": "286814fa52bacbe4215145e7cc947dec0e2f1520d566a5b4b4d9e144197bf7e2"
     },
     {
       "title": "Delete automation",
       "source": "https://docs.zocomputer.com/tools/delete-automation",
       "path": "tools/delete-automation.md",
-      "sha256": "e037c9ad4f0cf57d25b5d0e6d3a0a76ec4de5d3e0c3ea9763019ecc1842bc53b"
+      "sha256": "58e010314d67120a8f3162e46c6354a298b08126aa4aac7ae5c8bfde019c3d01"
     },
     {
       "title": "Delete persona",
       "source": "https://docs.zocomputer.com/tools/delete-persona",
       "path": "tools/delete-persona.md",
-      "sha256": "876235c53a8c295f7c7bb47103c463496333906ea590b5f6996edebe840a935d"
+      "sha256": "5796ceb01b0feaf8b8693fbd8e9047a8103ea93a38c14862cc4ade56c3581cc7"
     },
     {
       "title": "Delete rule",
       "source": "https://docs.zocomputer.com/tools/delete-rule",
       "path": "tools/delete-rule.md",
-      "sha256": "b9f36d885b2ff0dbde6ceb7289eba1484b0627d42cb546299e752e403e9a3e5e"
+      "sha256": "bab74ed79cc2dc6b917a85249c57fb0a035da37152ceb810fd5e4df8f804eaff"
     },
     {
       "title": "Remove asset from space",
       "source": "https://docs.zocomputer.com/tools/delete-space-asset",
       "path": "tools/delete-space-asset.md",
-      "sha256": "1080d018722d603e202e0dab88ee388c44278d8a5e36df47a415d8c129565d7f"
+      "sha256": "ed99273a61f60e23d4da4267208a42128e02bfcc1842d118d7c849e7f8931aa4"
     },
     {
       "title": "Delete from space",
@@ -313,109 +313,109 @@
       "title": "Delete service",
       "source": "https://docs.zocomputer.com/tools/delete-user-service",
       "path": "tools/delete-user-service.md",
-      "sha256": "b0f8c091ba5c2e50a5fe7a984a483e97e569f4a91f66fee183fbecc2893e5229"
+      "sha256": "2fd015338cd1aa8f4a93cb11190bdad55c91e7747b2f10b3494b3359dd8f05a0"
     },
     {
       "title": "Edit automation",
       "source": "https://docs.zocomputer.com/tools/edit-automation",
       "path": "tools/edit-automation.md",
-      "sha256": "50bb83b753bdc2fca242a58df01f5c64f9c0c4f812291ddd966566275a641c9f"
+      "sha256": "1189eaa05ca777f874140332462419fddd0347bc236037dba8f059cf6ca29894"
     },
     {
       "title": "Edit file",
       "source": "https://docs.zocomputer.com/tools/edit-file",
       "path": "tools/edit-file.md",
-      "sha256": "18e85918859b7cd9c5f7f2267f3aae968f61e7beed67eccb66b526c1104f6511"
+      "sha256": "7aaa147e615808e4b60374805bcf1dc0ee38f91a359c156a0abfb12bb7f4672e"
     },
     {
       "title": "Edit image",
       "source": "https://docs.zocomputer.com/tools/edit-image",
       "path": "tools/edit-image.md",
-      "sha256": "92c5a9109b911cff62339d6e79f15f73b4b963356019de2d16865607390bdef7"
+      "sha256": "3b1560f731bc9b5613429f798d57520b3e621a2f231483e633494cd9bbf75ec2"
     },
     {
       "title": "Edit persona",
       "source": "https://docs.zocomputer.com/tools/edit-persona",
       "path": "tools/edit-persona.md",
-      "sha256": "f287913ef4616cb309d2d463c4ef29c25deb8908df6378d0f595c8e3a1ecfe76"
+      "sha256": "afc9e3c284bb56b83e9a5c772d6a2345636a28b91612a3bbbbd1d1b09d3702f9"
     },
     {
       "title": "Edit rule",
       "source": "https://docs.zocomputer.com/tools/edit-rule",
       "path": "tools/edit-rule.md",
-      "sha256": "88f808d19cb74a05bec04715e6a752cb1dd1525adeb9af7b8be526424d816cc6"
+      "sha256": "5d2aa0fe1cd09ff5e9cc42f08056b8c2f0c821f0935dfa4b8c8db1643aa7e54a"
     },
     {
       "title": "Edit space route",
       "source": "https://docs.zocomputer.com/tools/edit-space-route",
       "path": "tools/edit-space-route.md",
-      "sha256": "ff7c94d565af62ee145096982f144c53c1374c66acd5a1e68a824148fe1eb339"
+      "sha256": "1c4206649db32ba68ae71258ebaa55273ec009036c432dcf6e097c1a1d4c1365"
     },
     {
       "title": "Find file conversations",
       "source": "https://docs.zocomputer.com/tools/find-file-conversations",
       "path": "tools/find-file-conversations.md",
-      "sha256": "eed11be8fa7c4152fca09bc5ded58164ac8192f12294bfac3332ee67cdef1484"
+      "sha256": "53160267bc89ddd5f6c1f478d1003ff667a792c0a1caddc4e9d7a7016664b0f6"
     },
     {
       "title": "Find similar links",
       "source": "https://docs.zocomputer.com/tools/find-similar-links",
       "path": "tools/find-similar-links.md",
-      "sha256": "3fb0cff85e247d424c07a86bbe9483c2793aa93cb2c0a91a81642b5434839ac5"
+      "sha256": "c179166022a0bf68b53070c651f91aa3e24fbaf41e8f35f42d48cc6f14052ab8"
     },
     {
       "title": "Generate diagram",
       "source": "https://docs.zocomputer.com/tools/generate-d2-diagram",
       "path": "tools/generate-d2-diagram.md",
-      "sha256": "a2200525c24fda70f336967ec4a42e5a5d6fad866e8d4ed7df67a564a04b5d88"
+      "sha256": "8cc0ab89c0b70214e04b3e0ee42576d91445fb3aaaafe630fb70e45222e51f9e"
     },
     {
       "title": "Generate image",
       "source": "https://docs.zocomputer.com/tools/generate-image",
       "path": "tools/generate-image.md",
-      "sha256": "fd857280f084cf0f7d0b52eeb63a9a1c97996b3b10c3cd89f4d798fadbbe77ec"
+      "sha256": "257f88e6a28430e7bdee568bf6d922371815248e500816d595cf036c7226f327"
     },
     {
       "title": "Generate speech",
       "source": "https://docs.zocomputer.com/tools/generate-speech",
       "path": "tools/generate-speech.md",
-      "sha256": "6c938c2fbc7d90fbed999a12620d0362e626b9ec566b1bd7130db97bc30ee52c"
+      "sha256": "a73382d51d60061e9d9593b4b5a45ddcd38fe78d553828a900144e6c464c5def"
     },
     {
       "title": "Generate video from image",
       "source": "https://docs.zocomputer.com/tools/generate-video",
       "path": "tools/generate-video.md",
-      "sha256": "4bbbb01e509cebde36761d1e1b9e8df781f6cc5f2ad39d6c8a68fa130d34d1fe"
+      "sha256": "cdb8725d31c014e271c70f40369923863cde5330a6f023b2d3bd587207711ef1"
     },
     {
       "title": "Get automation",
       "source": "https://docs.zocomputer.com/tools/get-automation",
       "path": "tools/get-automation.md",
-      "sha256": "e213067f8ca425d9c28194c6e082fedc98e60a4a15c34dc99d0159d93e0fe2f9"
+      "sha256": "8476f3ab77489b58cfaf99d28152507a3370ba0a06d51ed1a9efc7a28d8e0580"
     },
     {
       "title": "Get Discord history",
       "source": "https://docs.zocomputer.com/tools/get-discord-history",
       "path": "tools/get-discord-history.md",
-      "sha256": "35a2c1ad096e377ea5016f080ec489090ca196d2d6055cbaddde9ba7707215bc"
+      "sha256": "c9ec736a2c70337bebad5c8fb8d5b032fa301a387b7d8c09f56476c0ec7f46e0"
     },
     {
       "title": "Get Discord info",
       "source": "https://docs.zocomputer.com/tools/get-discord-info",
       "path": "tools/get-discord-info.md",
-      "sha256": "25316e2a5d9a80b02c444e71ddcc3e4a4f3d49b1af5907b3e84d9954d1fa3a3e"
+      "sha256": "1d6343cbe134a73730d4a8a4f8568fb8d318e7ea4432b9a925bb89a8d6e6f253"
     },
     {
       "title": "Get Slack history",
       "source": "https://docs.zocomputer.com/tools/get-slack-history",
       "path": "tools/get-slack-history.md",
-      "sha256": "4f54e6c93e985e1d9f8031ce0f576937192eed32bc6a5b3f388d59df79599bea"
+      "sha256": "e098827895c0b692a9ab93ec32f10ec4cfcc27ee6afdedbcddecbf4c4f0f8d28"
     },
     {
       "title": "Get Slack info",
       "source": "https://docs.zocomputer.com/tools/get-slack-info",
       "path": "tools/get-slack-info.md",
-      "sha256": "d890a5bb1f6d22340be52002828db04b630d850b2b10633137f66262c1bcaaed"
+      "sha256": "a2e317d1a508174c63b2d5ce6c0ee8cba2a18a17b5cf9acfb80ba9c8452168e5"
     },
     {
       "title": "Check space",
@@ -445,7 +445,7 @@
       "title": "Search files",
       "source": "https://docs.zocomputer.com/tools/grep-search",
       "path": "tools/grep-search.md",
-      "sha256": "4ce06cf0dd195a67c0b78773f99c0c6c604e93b9416b8767321cd87f5ff72a8e"
+      "sha256": "f3e4782af70f9945e98f3c1a3b913f03fa0a1f341dadcff26ca5bb3e526d71c2"
     },
     {
       "title": "Search images",
@@ -457,7 +457,7 @@
       "title": "List app tools",
       "source": "https://docs.zocomputer.com/tools/list-app-tools",
       "path": "tools/list-app-tools.md",
-      "sha256": "ba4b7da4efc88a43c731fa33b5c60fc14b7cc37760bcc5cc7a08e16837caed84"
+      "sha256": "cbdee350a996c4a37c1511d8a4facf46d2bba9667e58ae32e4bc698bf0721215"
     },
     {
       "title": "List automations",
@@ -529,13 +529,13 @@
       "title": "Search Google Maps",
       "source": "https://docs.zocomputer.com/tools/maps-search",
       "path": "tools/maps-search.md",
-      "sha256": "9d158000153b733cbfdd2496cbacaf05cfdc5ab11a8416b2204286a68198ee01"
+      "sha256": "3ac27c0c7248bfe34a10a833e0daaeeb81d4e1183a9f296698c382e695b56e34"
     },
     {
       "title": "Open MCP App",
       "source": "https://docs.zocomputer.com/tools/open-mcp-app",
       "path": "tools/open-mcp-app.md",
-      "sha256": "cb6f28c8fbfa4d57b5b1dd34da0679ebde6bcf6e61a08b88b4b5ea9b2cbded0b"
+      "sha256": "848f765a27cd2450847c961915abff286215fe7da7571e4b58da7513043fcad2"
     },
     {
       "title": "Open webpage",
@@ -547,25 +547,25 @@
       "title": "Proxy local service",
       "source": "https://docs.zocomputer.com/tools/proxy-local-service",
       "path": "tools/proxy-local-service.md",
-      "sha256": "c0b2a2dae3f4c008cc7cd6a45cb70200172acfa06b312b351d1c8fecfc6fa3e1"
+      "sha256": "1617f89283cc6a951465077dafd07657eed0c161bd0c210ea565f1d02e08ff53"
     },
     {
       "title": "Publish site",
       "source": "https://docs.zocomputer.com/tools/publish-site",
       "path": "tools/publish-site.md",
-      "sha256": "7d33ea263e0f93448c5e2139a89bad1c385cb2bb50be75198132fb0a920c1b36"
+      "sha256": "9d34312e6c6296b52d500a15be1fc78ddb022820a6d144536f5c367085144df9"
     },
     {
       "title": "Read file",
       "source": "https://docs.zocomputer.com/tools/read-file",
       "path": "tools/read-file.md",
-      "sha256": "73daf2415e054a54fd260052fdea64da0ea066d837468be3905dfda2eed47c9b"
+      "sha256": "ec4e376c163eeeb8b0147615c2169e2bf8ccee9462186249f16788131dceaffd"
     },
     {
       "title": "Read file conversation",
       "source": "https://docs.zocomputer.com/tools/read-file-conversation-context",
       "path": "tools/read-file-conversation-context.md",
-      "sha256": "200c520d24cf88593ca373839c142a7e559630ddff39ca759023e72e34d657b0"
+      "sha256": "e3a9d96731002927ec2c785eb45319be7678a83d1a4bf1eef0af54ea55d28d70"
     },
     {
       "title": "Read skill reference",
@@ -577,7 +577,7 @@
       "title": "Read webpage",
       "source": "https://docs.zocomputer.com/tools/read-webpage",
       "path": "tools/read-webpage.md",
-      "sha256": "535b9cd2d8dd1ca7c62ee9f3d368bc6b4e0cc3d84d1e3989c7559b2beed0af79"
+      "sha256": "b7c17b7ba5b1f9cde8c2a900a755d440e8b19a5a8987f7e4d5feb067735ce16d"
     },
     {
       "title": "Redo space change",
@@ -589,13 +589,13 @@
       "title": "Create service",
       "source": "https://docs.zocomputer.com/tools/register-user-service",
       "path": "tools/register-user-service.md",
-      "sha256": "7aa9bc31cef7ed6351c80f482f7cabd4745e1ad47fa17cea8fdd0500c96d366b"
+      "sha256": "eceb639c700425c6d56a27d0caa3de0b48a37296d5b2a0ebc4e1fa178705ae2f"
     },
     {
       "title": "Restart space",
       "source": "https://docs.zocomputer.com/tools/restart-space-server",
       "path": "tools/restart-space-server.md",
-      "sha256": "57c6eaf5bacac0a22d1fac5437fdf243370cead478e1d77b7c83eedf52162798"
+      "sha256": "59765eb6a7de24f79d49fa4855f65dfca54185a3303d4e93f381787d525a92ee"
     },
     {
       "title": "Save webpage",
@@ -613,67 +613,67 @@
       "title": "Find skills",
       "source": "https://docs.zocomputer.com/tools/search-skills",
       "path": "tools/search-skills.md",
-      "sha256": "c237ecc71f0b12b887f9cfcc305766025cc389f9ac4ba2cf4909119d7a072caa"
+      "sha256": "6eb6d192673beaf190031ea907359ea2fae181559680e5fdd1ccf853162dccce"
     },
     {
       "title": "Send Discord message",
       "source": "https://docs.zocomputer.com/tools/send-discord-message",
       "path": "tools/send-discord-message.md",
-      "sha256": "eccab481d2c20fd9ba972665e7337df48ad4d4babbd60f5f4dcf16e76680c87b"
+      "sha256": "2dbb22de8dae9badc0b1ee5d17ac464091c1d0dc44e231d35a970f783ebab64d"
     },
     {
       "title": "Send email",
       "source": "https://docs.zocomputer.com/tools/send-email-to-user",
       "path": "tools/send-email-to-user.md",
-      "sha256": "8e8a70764ad387963584d16ed09fe67797071f8417810b6ce928642f61553401"
+      "sha256": "4c46011ab84bbae351b2f09d1e0e57974bf93b7e245855c6022d6da445d06c82"
     },
     {
       "title": "Send Slack message",
       "source": "https://docs.zocomputer.com/tools/send-slack-message",
       "path": "tools/send-slack-message.md",
-      "sha256": "7a463261274a1b0637096bafa824c22ebedb9ae69f8a9fda337f726db2fc9c33"
+      "sha256": "27d549e6377f0f6886f9d7cf48054922f7aadac661881d6adf62d0d59f11d58a"
     },
     {
       "title": "Send SMS",
       "source": "https://docs.zocomputer.com/tools/send-sms-to-user",
       "path": "tools/send-sms-to-user.md",
-      "sha256": "a6f88f76a2066a4815962c9f0a59c4549aafa59fd661fbf0493886bdbf7a5650"
+      "sha256": "936f7fa9f11824aecf095851cefcba0182a2c3bb035013b59551eab5762e5948"
     },
     {
       "title": "Send Telegram message",
       "source": "https://docs.zocomputer.com/tools/send-telegram-message",
       "path": "tools/send-telegram-message.md",
-      "sha256": "427d6d17010a18ea03958703b8ae5af7b30c9466cdb01fa6b71ed1b60f9b4362"
+      "sha256": "0075d116be2f895b6d74771e5c34bdbcb8ea072407e8fd01257506690a43a792"
     },
     {
       "title": "Diagnose service",
       "source": "https://docs.zocomputer.com/tools/service-doctor",
       "path": "tools/service-doctor.md",
-      "sha256": "42ee55319b99496f75c1677b396f89dd9bf29f768288fefc3fd1cce622329e5e"
+      "sha256": "84f9f5052a0aa6a241343f3d0bf2306bbcb862abc3092dd8be7ab9fd017309c9"
     },
     {
       "title": "Set active persona",
       "source": "https://docs.zocomputer.com/tools/set-active-persona",
       "path": "tools/set-active-persona.md",
-      "sha256": "613acbb900b189e08078b0254a7d490c8d36580d11093c3798f7131c2ecfba4d"
+      "sha256": "76f812da047f3f0bc62444da444782da521bad7a0a19c42ef8850c7d0e0a7815"
     },
     {
       "title": "Set persona scopes",
       "source": "https://docs.zocomputer.com/tools/set-persona-scopes",
       "path": "tools/set-persona-scopes.md",
-      "sha256": "e8fcff02f159e0f6537e38928dc9b58b3466ad4674cb53bc2be2bb28c9657dd6"
+      "sha256": "5826365094f942ee1b5e2b43aa06eafc30156f2ebbe9c6fba7994dce6f40c062"
     },
     {
       "title": "Transcribe audio",
       "source": "https://docs.zocomputer.com/tools/transcribe-audio",
       "path": "tools/transcribe-audio.md",
-      "sha256": "bf1ce42a10971cc3c7005b5181cf6232e590527144e6e3e8c5479cab51e1ca4b"
+      "sha256": "f218850fa82bbc0d5004afaca6acd1e2d69e66c84209c7c5e24ebe4b77d9096e"
     },
     {
       "title": "Transcribe video",
       "source": "https://docs.zocomputer.com/tools/transcribe-video",
       "path": "tools/transcribe-video.md",
-      "sha256": "57828c1140b8d8083ac404b7b4c4df8d5e24d4879c0859998a39aec10e2df2ae"
+      "sha256": "95464d3bd774fc4972c1a30f7013000c9bec28e8e06c22a4923ed1c0d62270ec"
     },
     {
       "title": "Undo space change",
@@ -685,43 +685,43 @@
       "title": "Unpublish site",
       "source": "https://docs.zocomputer.com/tools/unpublish-site",
       "path": "tools/unpublish-site.md",
-      "sha256": "7414f85fe5dd61df7f7cc6ee4ed5fd50b33b8063deb36ddd146a1ea7d4842cf2"
+      "sha256": "cf8ede024ad604bc3fb6f7c48915e0e1d01c7cade62a5484f9101bb4233dbdea"
     },
     {
       "title": "Upload asset to space",
       "source": "https://docs.zocomputer.com/tools/update-space-asset",
       "path": "tools/update-space-asset.md",
-      "sha256": "363735633cc1d10e6f2a387b4080209e3f10ebe27680bf4a5c8945eca2f5a224"
+      "sha256": "a2a013520c2e12214d94f99ed6eb38c18433e122bb9a5052e24bded6143b7047"
     },
     {
       "title": "Update space settings",
       "source": "https://docs.zocomputer.com/tools/update-space-settings",
       "path": "tools/update-space-settings.md",
-      "sha256": "be79df3caa3c725730012f6b1c65a883cd9a285a88369776b9648008638c16ec"
+      "sha256": "6e615b9d3d77a058084e63bfd2f891783211b07d7ecee1b80c8ce5da5b1edaf8"
     },
     {
       "title": "Update orders",
       "source": "https://docs.zocomputer.com/tools/update-stripe-orders",
       "path": "tools/update-stripe-orders.md",
-      "sha256": "e0a1a81af1d929aacf6bd9c16d7c1b7743bbafec70163ff7d508d8990271f519"
+      "sha256": "f4c16a3bf414565c79bfe933862db80cccef62b7582a49a42fb548bf3da533ee"
     },
     {
       "title": "Update payment link",
       "source": "https://docs.zocomputer.com/tools/update-stripe-payment-link",
       "path": "tools/update-stripe-payment-link.md",
-      "sha256": "fe699df16899b84652bc52784df6febc93c1b57a44ca2e0c69e385e0c12e3120"
+      "sha256": "37e8bc25bb90713d298c74f81f8878d9a99cc6531f3b6116f802d876225cdb71"
     },
     {
       "title": "Update product",
       "source": "https://docs.zocomputer.com/tools/update-stripe-product",
       "path": "tools/update-stripe-product.md",
-      "sha256": "2b2b28217e00a9d18b33273f4bef4eb3da8e6b607e69ed6c951f503bd92f2594"
+      "sha256": "3a9c807ab3e0cbbc4534e499a9491c9d101887573167622027c29664b7b69d0d"
     },
     {
       "title": "Update service",
       "source": "https://docs.zocomputer.com/tools/update-user-service",
       "path": "tools/update-user-service.md",
-      "sha256": "2d0b9722a2f27cf8c0954c12e605617777786a0cac36e4ede7394816c10fd54b"
+      "sha256": "ee7c57ddfdcd138e7d04feb1bb669bbaeaf3f9e5874d709ebb67c53d69ca7f85"
     },
     {
       "title": "Update user settings",
@@ -733,85 +733,85 @@
       "title": "Use Airtable",
       "source": "https://docs.zocomputer.com/tools/use-app-airtable",
       "path": "tools/use-app-airtable.md",
-      "sha256": "1451e85fc3a3aff230edaf00417ca607dea12354624d1720af9889fc7b130a3d"
+      "sha256": "c1dd565de44889d3ae7d4a41971637b027ba67853458a6bd646af54dc31c124d"
     },
     {
       "title": "Use Dropbox",
       "source": "https://docs.zocomputer.com/tools/use-app-dropbox",
       "path": "tools/use-app-dropbox.md",
-      "sha256": "6041f4659fae9154f0f1ff9d3c56eb26092f9a2300748c8f57d2681c896f366d"
+      "sha256": "0fda4bfe95fc9620ec1f5770d67dba88ed5a0f3b3388f5c6c0034b5e32817016"
     },
     {
       "title": "Use Gmail",
       "source": "https://docs.zocomputer.com/tools/use-app-gmail",
       "path": "tools/use-app-gmail.md",
-      "sha256": "e8b381845c26394aec70cf7372ae420e9ee011230d74dcc99ffc7f220f436da5"
+      "sha256": "af98f172d4732c3b1d9283b9547abcfc6a89e3de51982801d38f53aeadc6df10"
     },
     {
       "title": "Use Google Calendar",
       "source": "https://docs.zocomputer.com/tools/use-app-google-calendar",
       "path": "tools/use-app-google-calendar.md",
-      "sha256": "aab6321e42f7b1823242216b0ee47cababa72ba0b5a2658e1df6a297a3da3aa8"
+      "sha256": "0bb5c594af28193d5604ed0501b773d9cc607ec915b93d13d4aff7a812f068dd"
     },
     {
       "title": "Use Google Drive",
       "source": "https://docs.zocomputer.com/tools/use-app-google-drive",
       "path": "tools/use-app-google-drive.md",
-      "sha256": "66ddb55c6275d26f28ea3875e8dcd972fcc4d69bafc5bc14e9181368295a6a5d"
+      "sha256": "5691a5816045c5b834be3acf6b627d408bdf3e408aca8675e87c79c0f5b01a22"
     },
     {
       "title": "Use Google Sheets",
       "source": "https://docs.zocomputer.com/tools/use-app-google-sheets",
       "path": "tools/use-app-google-sheets.md",
-      "sha256": "dee6d2eb781a1b3b7cca1c2ffb0fc71fb195a78e9c3857c5a80aacbf46146aa4"
+      "sha256": "4e9473ec82ee871270a527f1355898cae5368e7a48e01432a5f0681c26a523ef"
     },
     {
       "title": "Use Google Tasks",
       "source": "https://docs.zocomputer.com/tools/use-app-google-tasks",
       "path": "tools/use-app-google-tasks.md",
-      "sha256": "a9b45e28ff1b39078fed84211f937f99440b7145c92e3a684b3eaec4b2cbd393"
+      "sha256": "08aee82dfd415d5ef2bf7aca25a818f57d65dcbc4ee333c8b002e0b4b588ff6e"
     },
     {
       "title": "Use Linear",
       "source": "https://docs.zocomputer.com/tools/use-app-linear",
       "path": "tools/use-app-linear.md",
-      "sha256": "95de42863a366b35735c39d9f8e4b597706bc9352414fa710bc6084c0605697b"
+      "sha256": "9b32782994563ec60a31b772d4d1eaabed1393d6722e3864a1541fe82ce915c3"
     },
     {
       "title": "Use OneDrive",
       "source": "https://docs.zocomputer.com/tools/use-app-microsoft-onedrive",
       "path": "tools/use-app-microsoft-onedrive.md",
-      "sha256": "ea156868d97056e24379a697a3954b03aaff001297b1bc629a18ac1e5bab39c5"
+      "sha256": "fe9822e0466138f87fc0770b27dae2e4c423a11588441674c3da6b05ae9b190a"
     },
     {
       "title": "Use Outlook",
       "source": "https://docs.zocomputer.com/tools/use-app-microsoft-outlook",
       "path": "tools/use-app-microsoft-outlook.md",
-      "sha256": "1eb792357629a3b86489b45be830cad0d7bcdbe28e5d44a722ebe05045af44ce"
+      "sha256": "219e91ea9686d2773299f9b188821081b1c94be3bcabd03effbe76c301eb2b19"
     },
     {
       "title": "Use Outlook Calendar",
       "source": "https://docs.zocomputer.com/tools/use-app-microsoft-outlook-calendar",
       "path": "tools/use-app-microsoft-outlook-calendar.md",
-      "sha256": "b208c285f6d9d03ba30990612552046b50ed9f542199117059020b96c693fb63"
+      "sha256": "aa9d0ed6923518029c14c002a6e4e44403f1a6ee9a66b1a9c4bf4ee05645eceb"
     },
     {
       "title": "Use Notion",
       "source": "https://docs.zocomputer.com/tools/use-app-notion",
       "path": "tools/use-app-notion.md",
-      "sha256": "1fa155b389b04184b3c33594df8b968f7afd17ce888ffca8a9c7ffb2fe495136"
+      "sha256": "5a9af65f8554a3ce5f00dee7ead147e10715ec7ded09e234a21d549f5a9b8fd4"
     },
     {
       "title": "Use Spotify",
       "source": "https://docs.zocomputer.com/tools/use-app-spotify",
       "path": "tools/use-app-spotify.md",
-      "sha256": "54cd63354bf221c2add863efbd8cc21d6a17ab919b130bc2ce2f55f4b1560418"
+      "sha256": "ea1943a505d2802d44dc75ebb89dec282cc6c7d3598022295b4c9475f27b84a5"
     },
     {
       "title": "Use X",
       "source": "https://docs.zocomputer.com/tools/use-app-x",
       "path": "tools/use-app-x.md",
-      "sha256": "84ee0720990e872f600db027ad2e3cedcbef968b08b3fb9323fb628102d2cd10"
+      "sha256": "1b9f08c61d5c688df0481b95172b29281476a111f1f16cf4bb50de865e653d8a"
     },
     {
       "title": "Use device",
@@ -823,13 +823,13 @@
       "title": "Use integration",
       "source": "https://docs.zocomputer.com/tools/use-integration",
       "path": "tools/use-integration.md",
-      "sha256": "6c31daa7fb854db66eab9af891c9aef7e74ab177022190587ad7091ce5b76d77"
+      "sha256": "4d18a923e485aed5310cc047c8f041b699753db6f4f4b6c5cc5a2582814365d0"
     },
     {
       "title": "Use webpage",
       "source": "https://docs.zocomputer.com/tools/use-webpage",
       "path": "tools/use-webpage.md",
-      "sha256": "9d4f46d369c3da7cda7db24b98eab068ef2dc48b34a8792cdc53345a838c984d"
+      "sha256": "5d96d62d20091d4351d11b11fe4a1da4d9a270dce6bcd94399b9fe33863c7d29"
     },
     {
       "title": "View webpage",
@@ -841,31 +841,31 @@
       "title": "Research the web",
       "source": "https://docs.zocomputer.com/tools/web-research",
       "path": "tools/web-research.md",
-      "sha256": "23e6056f3ff701d4c1f6d80a1679d84351f283a069927a32b64d603ed25a6f9b"
+      "sha256": "dc4f43a36479aeba0a27e34cdec0da00dcb7e2e2558ad29a66d25fb363710343"
     },
     {
       "title": "Search the web",
       "source": "https://docs.zocomputer.com/tools/web-search",
       "path": "tools/web-search.md",
-      "sha256": "666e9d46f845138ea607567a3703aeaca178c57765483e1492db81b67539a933"
+      "sha256": "504355150550c4613e70cd7ca09f3851c5904dabfbe8868d8fb6693690a1e2e5"
     },
     {
       "title": "Create file",
       "source": "https://docs.zocomputer.com/tools/write-file",
       "path": "tools/write-file.md",
-      "sha256": "64a2864a48309b274b9af9a374decfb7cbfe83a98772544d920cf364c13f1502"
+      "sha256": "0c19cb8190b4ada9eb93f5e5b20abb310c3f6f14790d85e9cebbc97e7515017d"
     },
     {
       "title": "Write space route",
       "source": "https://docs.zocomputer.com/tools/write-space-route",
       "path": "tools/write-space-route.md",
-      "sha256": "a0d895b499b4c88ece9b0b44c18b133cbd01b93fe249c5d27c8042b030722828"
+      "sha256": "9029e44002e06b61f239769967e8fb4bcb876dbbaf2dd6d67407b07edccc24fd"
     },
     {
       "title": "Search X",
       "source": "https://docs.zocomputer.com/tools/x-search",
       "path": "tools/x-search.md",
-      "sha256": "6ac4ab65ee1fc7a5d7f8627f3f496a97150f9f0faa30540e280a949324c8da4e"
+      "sha256": "5aee9d4b2e36f602b89f6d4aa8e37dd909f424c8cb4ed5297894d213ad1ab12a"
     },
     {
       "title": "zo.pub",

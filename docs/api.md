@@ -52,19 +52,19 @@ Base URL: `https://api.zo.computer`
 >
 > Your message to Zo
 >
-> **conversation\_id** `string`
+> **conversation_id** `string`
 >
 > Continue an existing conversation
 >
-> **model\_name** `string`
+> **model_name** `string`
 >
 > Override the default model (use `/models/available` to list options)
 >
-> **persona\_id** `string`
+> **persona_id** `string`
 >
 > Override the active persona (use `/personas/available` to list options)
 >
-> **output\_format** `object`
+> **output_format** `object`
 >
 > JSON Schema for structured output
 >
@@ -85,7 +85,7 @@ Base URL: `https://api.zo.computer`
 >
 > Zo's response. Returns an object if `output_format` was specified.
 >
-> **conversation\_id** `string`
+> **conversation_id** `string`
 >
 > ID to continue this conversation in subsequent requests.
 >
@@ -141,7 +141,7 @@ Base URL: `https://api.zo.computer`
 >
 > List of available models
 >
-> **models\[].model\_name** `string`
+> **models\[].model_name** `string`
 >
 > The value to pass to `model_name` in `/zo/ask`
 >
@@ -161,11 +161,11 @@ Base URL: `https://api.zo.computer`
 >
 > Either "fast" or "capable", indicating the model's speed/capability tradeoff
 >
-> **models\[].context\_window** `number | null`
+> **models\[].context_window** `number | null`
 >
 > Maximum context window size in tokens
 >
-> **models\[].is\_byok** `boolean`
+> **models\[].is_byok** `boolean`
 >
 > Whether this is a BYOK (Bring Your Own Key) model
 

@@ -9,7 +9,7 @@ Use for new routes or full rewrites. For edits to an existing route, prefer `edi
 
 Route path starting with '/'. Use '/' for custom home page.
 
-**route\_type** `string` *required*
+**route_type** `string` *required*
 
 Either 'api' or 'page'.
 

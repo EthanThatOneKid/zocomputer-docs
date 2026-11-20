@@ -7,27 +7,27 @@ Update space settings — space-globally or for a single page route.
 
 Empty string (default) for space-global settings; route path (e.g. "/" or "/about") for per-page override.
 
-**site\_title** `string`
+**site_title** `string`
 
 Title override. Pass "default" to clear.
 
-**site\_description** `string`
+**site_description** `string`
 
 Meta description. Pass "default" to clear.
 
-**og\_image\_url** `string`
+**og_image_url** `string`
 
 Asset path for OG image (e.g. "/assets/og.png"). Pass "default" to clear.
 
-**favicon\_url** `string`
+**favicon_url** `string`
 
 Asset path for favicon. Space-global only.
 
-**custom\_head\_html** `string`
+**custom_head_html** `string`
 
 HTML for \<head>. Space-global only.
 
-**robots\_txt** `string`
+**robots_txt** `string`
 
 Custom robots.txt. Space-global only.
 
@@ -35,7 +35,7 @@ Custom robots.txt. Space-global only.
 
 true adds noindex/nofollow, false removes it, "default" clears any per-page override (inherit from space).
 
-**custom\_404\_route** `string`
+**custom_404_route** `string`
 
 Custom 404 route path. Space-global only.
 
@@ -43,6 +43,6 @@ Custom 404 route path. Space-global only.
 
 HTML lang attribute. Space-global only.
 
-**atproto\_did** `string`
+**atproto_did** `string`
 
 AT Protocol DID. Space-global only.

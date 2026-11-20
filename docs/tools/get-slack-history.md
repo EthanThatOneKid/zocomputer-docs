@@ -1,19 +1,19 @@
 
 Get message history from a Slack channel or thread.
 
-When called from a Slack conversation, the tool description includes the current channel\_id, thread\_id, and team\_id. These are used as defaults when not specified.
+When called from a Slack conversation, the tool description includes the current channel_id, thread_id, and team_id. These are used as defaults when not specified.
 
 ## Parameters
 
-**channel\_id** `string`
+**channel_id** `string`
 
 Slack channel ID to read from. Omit to use the current conversation's channel.
 
-**team\_id** `string`
+**team_id** `string`
 
 Slack workspace team ID. Omit to use the current conversation's workspace.
 
-**thread\_ts** `string`
+**thread_ts** `string`
 
 Parent message timestamp to read thread replies. Omit for channel-level messages.
 
@@ -27,7 +27,7 @@ Slack timestamp — fetch messages after this time.
 
 **cursor** `string`
 
-Pagination cursor from a previous response's next\_cursor.
+Pagination cursor from a previous response's next_cursor.
 
 **limit** `number` (default: 50)
 

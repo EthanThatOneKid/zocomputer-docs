@@ -5,6 +5,6 @@ space site.
 
 ## Parameters
 
-**asset\_path** `string` *required*
+**asset_path** `string` *required*
 
 URL path of the asset to delete, e.g. '/images/logo.png'.

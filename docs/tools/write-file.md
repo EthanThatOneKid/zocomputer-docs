@@ -5,7 +5,7 @@ Returns a message indicating success or failure, including the absolute path of 
 
 ## Parameters
 
-**target\_file** `string` *required*
+**target_file** `string` *required*
 
 The absolute path of the file to create or rewrite.
 

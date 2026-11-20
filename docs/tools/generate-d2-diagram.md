@@ -9,10 +9,10 @@ D2 is a domain-specific language for diagramming ([https://d2lang.com](https://d
 
 Valid D2 source (required, plain text).
 
-**file\_stem** `string` *required*
+**file_stem** `string` *required*
 
 Base filename for both `.d2` and `.png`.
 
-**output\_dir** `string`
+**output_dir** `string`
 
 Optional absolute directory for the PNG (defaults to `/home/workspace/Images`).

@@ -3,11 +3,11 @@ Call a server tool through an open MCP App.
 
 ## Parameters
 
-**app\_id** `string` *required*
+**app_id** `string` *required*
 
-App instance ID from open\_mcp\_app in this conversation.
+App instance ID from open_mcp_app in this conversation.
 
-**tool\_name** `string` *required*
+**tool_name** `string` *required*
 
 Exact server tool name.
 

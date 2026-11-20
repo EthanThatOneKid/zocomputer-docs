@@ -3,7 +3,7 @@ Edit an existing rule.
 
 ## Parameters
 
-**rule\_id** `string` *required*
+**rule_id** `string` *required*
 
 Identifier of the rule to update.
 

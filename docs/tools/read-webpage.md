@@ -9,6 +9,6 @@ For standard webpages, the content is saved as Markdown to Zo's workspace for th
 
 The URL of the webpage to visit.
 
-**use\_browser** `string`
+**use_browser** `string`
 
 Whether to use Zo's browser to visit the page (false by default).

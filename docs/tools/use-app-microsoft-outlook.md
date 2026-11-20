@@ -3,17 +3,17 @@ Work with the user's connected Microsoft Outlook account.
 
 ## Parameters
 
-**tool\_name** `string` *required*
+**tool_name** `string` *required*
 
 Exact tool name returned by `list_app_tools`.
 
-**configured\_props** `object` *required*
+**configured_props** `object` *required*
 
 The configured props for the action (e.g., `{"to": "team@example.com", "subject": "Subject", "body": "Body"}`)
 
-**download\_path** `string`
+**download_path** `string`
 
-Optional absolute path to save downloaded file. Falls back to configured\_props\["filename"].
+Optional absolute path to save downloaded file. Falls back to configured_props\["filename"].
 
 **email** `string`
 

@@ -7,11 +7,11 @@ Search the web using a search engine.
 
 Search query.
 
-**time\_range** `string` (default: anytime)
+**time_range** `string` (default: anytime)
 
-Recency window for results: "anytime", "day", "week", "month", "year" (aliases: "a", "d", "w", "m", "y"), or a shorthand like "4h", "48h", "7d", "2w". "anytime" applies no date filter. Unrecognized values are treated as "anytime". When both an explicit date range and time\_range are given, the explicit dates win.
+Recency window for results: "anytime", "day", "week", "month", "year" (aliases: "a", "d", "w", "m", "y"), or a shorthand like "4h", "48h", "7d", "2w". "anytime" applies no date filter. Unrecognized values are treated as "anytime". When both an explicit date range and time_range are given, the explicit dates win.
 
-**include\_domains** `string[]`
+**include_domains** `string[]`
 
 List of domains to constrain results.
 

@@ -3,17 +3,17 @@ Work with the user's connected Google Drive account (includes Google Docs, Sheet
 
 ## Parameters
 
-**tool\_name** `string` *required*
+**tool_name** `string` *required*
 
 Exact tool name returned by `list_app_tools`.
 
-**configured\_props** `object` *required*
+**configured_props** `object` *required*
 
 The configured props for the action (e.g., `{"filePath": "/home/workspace/profile.jpeg", "mimeType": "image/jpeg"}`)
 
-**download\_path** `string`
+**download_path** `string`
 
-Optional absolute path to save downloaded file. Falls back to configured\_props\["filePath"].
+Optional absolute path to save downloaded file. Falls back to configured_props\["filePath"].
 
 **email** `string`
 

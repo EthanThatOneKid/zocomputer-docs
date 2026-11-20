@@ -19,7 +19,7 @@ You can change a service's mode in place instead of deleting and recreating it.
 
 ## Parameters
 
-**service\_id** `string` *required*
+**service_id** `string` *required*
 
 Identifier of the service to update.
 
@@ -31,7 +31,7 @@ Optional. Unique label for the service (lowercase and hyphens).
 
 Optional new mode: "http", "tcp", or "process".
 
-**local\_port** `number` (default: -1)
+**local_port** `number` (default: -1)
 
 Optional. Localhost port for networked services (injected as PORT env var). Required when switching from "process" to "http" or "tcp".
 
@@ -43,7 +43,7 @@ Optional. Command to run the service.
 
 Optional. Working directory for the entrypoint.
 
-**env\_vars** `object`
+**env_vars** `object`
 
 Optional. Environment variables. PORT will be overridden for networked services and is not set for process-only services.
 

@@ -13,7 +13,7 @@ Product name (e.g., "Consulting Session", "E-book Download")
 
 Product description (optional)
 
-**amount\_cents** `number` (default: -1)
+**amount_cents** `number` (default: -1)
 
 Price in cents (e.g., 1000 for \$10.00). If provided, creates a price and payment link.
 
@@ -25,13 +25,13 @@ Currency code (default: "usd")
 
 For subscriptions, provide interval info (e.g., `{"interval": "month", "interval_count": 1}`)
 
-**redirect\_url** `string`
+**redirect_url** `string`
 
-URL to redirect customer to after payment (mutually exclusive with hosted\_confirmation\_message)
+URL to redirect customer to after payment (mutually exclusive with hosted_confirmation_message)
 
-**hosted\_confirmation\_message** `string`
+**hosted_confirmation_message** `string`
 
-Custom message for Stripe's hosted confirmation page (mutually exclusive with redirect\_url)
+Custom message for Stripe's hosted confirmation page (mutually exclusive with redirect_url)
 
 **testmode** `boolean` (default: false)
 

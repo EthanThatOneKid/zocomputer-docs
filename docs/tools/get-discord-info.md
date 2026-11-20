@@ -1,7 +1,7 @@
 
 Look up Discord servers, channels, threads, or members.
 
-When called from a Discord conversation, the tool description includes the current channel\_id, thread\_id, and guild\_id. These are used as defaults when not specified.
+When called from a Discord conversation, the tool description includes the current channel_id, thread_id, and guild_id. These are used as defaults when not specified.
 
 ## Parameters
 
@@ -9,7 +9,7 @@ When called from a Discord conversation, the tool description includes the curre
 
 What to list: "guilds", "channels", "threads", or "members" (default "channels").
 
-**guild\_id** `string`
+**guild_id** `string`
 
 Discord server ID. Required for channels/threads/members unless the current conversation is in a server (then it defaults to that server).
 

@@ -3,11 +3,11 @@ Work with the user's connected Google Calendar account.
 
 ## Parameters
 
-**tool\_name** `string` *required*
+**tool_name** `string` *required*
 
 Exact tool name returned by `list_app_tools`.
 
-**configured\_props** `object` *required*
+**configured_props** `object` *required*
 
 The configured props for the action (e.g., `{"calendarId": "primary", "singleEvents": true, "orderBy": "startTime", "timeMin": "2024-01-01T00:00:00-05:00", "timeMax": "2024-01-02T00:00:00-05:00"}`)
 

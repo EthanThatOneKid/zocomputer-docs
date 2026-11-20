@@ -9,7 +9,7 @@ If the user has connected their Gmail account, another way to send email is usin
 
 Email subject line. Must be non-empty.
 
-**markdown\_body** `string` *required*
+**markdown_body** `string` *required*
 
 Email body in Markdown. May be empty when attachments are provided.
 
