@@ -11,6 +11,8 @@ Service modes:
 
 Use "process" for anything that doesn't need to be reached from outside the host. Process-only services do not count toward hosted-service limits.
 
+UDP is not supported: there is no UDP mode, and the host's tunnels carry TCP only.
+
 Visibility (HTTP only):
 
 * public (default): reachable at \*.zocomputer.io without auth

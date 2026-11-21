@@ -589,7 +589,7 @@
       "title": "Create service",
       "source": "https://docs.zocomputer.com/tools/register-user-service",
       "path": "tools/register-user-service.md",
-      "sha256": "eceb639c700425c6d56a27d0caa3de0b48a37296d5b2a0ebc4e1fa178705ae2f"
+      "sha256": "e38ce48b1da59cb94bd7787efa0972c595d6ad6d08514e08f73bc890577b31ff"
     },
     {
       "title": "Restart space",
