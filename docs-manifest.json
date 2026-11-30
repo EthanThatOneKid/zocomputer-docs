@@ -19,7 +19,7 @@
       "title": "Get the full model catalog",
       "source": "https://docs.zocomputer.com/api-reference/ai/get-the-full-model-catalog",
       "path": "api-reference/ai/get-the-full-model-catalog.md",
-      "sha256": "ea64e06a32bd86459480abfc71d15e814195a860d32f00d58cc4ea9ed074f78f"
+      "sha256": "dac66b16e5a073459055823b175a5a265cb1f55c7b834e36930338c5aa78968f"
     },
     {
       "title": "List available models",
