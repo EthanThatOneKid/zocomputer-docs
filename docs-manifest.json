@@ -19,7 +19,7 @@
       "title": "Get the full model catalog",
       "source": "https://docs.zocomputer.com/api-reference/ai/get-the-full-model-catalog",
       "path": "api-reference/ai/get-the-full-model-catalog.md",
-      "sha256": "dac66b16e5a073459055823b175a5a265cb1f55c7b834e36930338c5aa78968f"
+      "sha256": "b43ac7eba57f22990e88aad1119fd4537b3973e25ea4c6f503f500cb8f18b0f4"
     },
     {
       "title": "List available models",
@@ -379,7 +379,7 @@
       "title": "Generate speech",
       "source": "https://docs.zocomputer.com/tools/generate-speech",
       "path": "tools/generate-speech.md",
-      "sha256": "a73382d51d60061e9d9593b4b5a45ddcd38fe78d553828a900144e6c464c5def"
+      "sha256": "3835d0bd529eba895065fa32fc43ab8443470b385089b08bd4d86c3b82087aeb"
     },
     {
       "title": "Generate video from image",

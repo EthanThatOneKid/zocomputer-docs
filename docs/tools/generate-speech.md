@@ -17,9 +17,9 @@ Output base name.
 
 Output directory. Defaults to /home/workspace/Audio.
 
-**voice** `string` (default: eve)
+**voice** `string`
 
-Preset voice: ara, eve, leo, rex, or sal.
+One of the speech model's preset voices. Empty uses the model's default voice.
 
 **format** `string` (default: mp3)
 
