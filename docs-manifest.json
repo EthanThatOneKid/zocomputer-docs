@@ -577,7 +577,7 @@
       "title": "Read webpage",
       "source": "https://docs.zocomputer.com/tools/read-webpage",
       "path": "tools/read-webpage.md",
-      "sha256": "b7c17b7ba5b1f9cde8c2a900a755d440e8b19a5a8987f7e4d5feb067735ce16d"
+      "sha256": "cb6f3fe4af2773f2ba21df7448cb2ec6e79ccdce3ce75e73f1726c5673f0b295"
     },
     {
       "title": "Redo space change",
@@ -601,7 +601,7 @@
       "title": "Save webpage",
       "source": "https://docs.zocomputer.com/tools/save-webpage",
       "path": "tools/save-webpage.md",
-      "sha256": "9ec815b94427913f5414b0eb22764b650c889c76d9335cf410ff25250fc80bf1"
+      "sha256": "28c3d3f54232d6167fffc85e6b5859cbc5e498aca9d7cc2bfa87afbfbcb0daf6"
     },
     {
       "title": "Search app catalog",
