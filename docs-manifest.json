@@ -1,7 +1,7 @@
 {
   "source_url": "https://docs.zocomputer.com/llms-full.txt",
   "output_dir": "docs",
-  "count": 145,
+  "count": 143,
   "items": [
     {
       "title": "API",
@@ -106,22 +106,10 @@
       "sha256": "de2ed94fe537f91a80b6e94f8e7a281bd193811771e1cc7af660dd7ace878598"
     },
     {
-      "title": "Privacy Policy",
-      "source": "https://docs.zocomputer.com/information/privacy-policy",
-      "path": "information/privacy-policy.md",
-      "sha256": "76c89642dfcf96b3f5aed97d79c04d14139fc80aa8d51321cc9ab4f5ec2e38f3"
-    },
-    {
       "title": "Security",
       "source": "https://docs.zocomputer.com/information/security",
       "path": "information/security.md",
-      "sha256": "dc3cd2da70473c7941532b37edf3eea5fc71e642f67b3564de477bbdd9421c54"
-    },
-    {
-      "title": "Terms of Service",
-      "source": "https://docs.zocomputer.com/information/terms",
-      "path": "information/terms.md",
-      "sha256": "fe9a92f3e9e7b808c1bc87b8ad8f17e2cf69fa02020b8d640bbc6156b46a3f04"
+      "sha256": "eceed3ddccb9673b49d0a846cb35e7c532c2af5cd0496efb7f0b8e703fc9913e"
     },
     {
       "title": "Introduction",
