@@ -505,7 +505,7 @@
       "title": "List services",
       "source": "https://docs.zocomputer.com/tools/list-user-services",
       "path": "tools/list-user-services.md",
-      "sha256": "08b5befc72e8030d09f876eb1ce97c35d9e57d7d8f9523144cebf59a442e2fe7"
+      "sha256": "2a59b5aeec31ffae058fed26603a0e21936dacd6df0f644376e0742cbfc4a829"
     },
     {
       "title": "Load skill",
